@@ -1,13 +1,12 @@
 ### TEAM
-* [팀 스페이스 링크](실제 링크 주소)
-* [그라운드룰](그라운드룰)
+* [🐝 팀 노션스페이스](https://psychedelic-pumpkin-26b.notion.site/HoneyFlow-12a9594041ea80fc9ae3d4cff0b6cc3a?pvs=4)
+* [🤝 그라운드룰](그라운드룰)
 
 ### RULES
 
 ### DOCS
-* [서비스 개요](서비스-개요)
-* [프로토타입](실제 링크 주소)
+* [🍯 서비스 개요](서비스-개요)
+* [🖥️ 프로토타입](https://www.figma.com/design/Uewm0B9ooTzIyN1pY9ZFVl/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=1d79d2yie33koahH-1)
 
-### PRESENT
-* [Week1](실제 링크 주소)
-* [Week2](실제 링크 주소)
+### PRESENTATION
+* [Week1](https://www.figma.com/slides/1IVb6FeSzYntr7dMT2rMOa/%EB%8D%B0%EB%AA%A8-week1?node-id=1-545&t=SDq55G51OTySXohj-1)
