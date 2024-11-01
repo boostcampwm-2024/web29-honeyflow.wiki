@@ -10,3 +10,6 @@
 
 ### PRESENTATION
 * [Week1 기획공유](https://www.figma.com/slides/1IVb6FeSzYntr7dMT2rMOa/%EB%8D%B0%EB%AA%A8-week1?node-id=1-545&t=SDq55G51OTySXohj-1)
+
+### 팀회고
+* [Week1](https://www.figma.com/board/uO3WAeLL6HPZ2GhHQ20Pbf/%ED%9A%8C%EA%B3%A0?node-id=88-523&t=mpQmEvfJ2uvPu4an-1)
