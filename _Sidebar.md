@@ -1,6 +1,6 @@
 ### TEAM
 * [🐝 팀 노션스페이스](https://psychedelic-pumpkin-26b.notion.site/HoneyFlow-12a9594041ea80fc9ae3d4cff0b6cc3a?pvs=4)
-* [🤝 그라운드룰](그라운드룰)
+* [🤝 그라운드 룰](그라운드 룰)
 
 ### RULES
 * [⚒️ Git & Github 컨벤션](https://psychedelic-pumpkin-26b.notion.site/Git-GitHub-517a0a94079d4b7b8a714e0e47d0d387?pvs=4)
