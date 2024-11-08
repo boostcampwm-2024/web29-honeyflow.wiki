@@ -1,7 +1,12 @@
+<div align="center">
+
+# HoneyFlow
+
 ![honeyflow-thumbnail](https://github.com/user-attachments/assets/406cabae-46ef-47b6-8ded-cbef3271588e)
 
 끈적끈적 꿀처럼 이루어지는 협업 지식 관리 툴 🍯
 
+</div>
 <br />
 
 ## 프로젝트 소개
