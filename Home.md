@@ -1,4 +1,5 @@
-![honeyflow-thumbnail](https://github.com/user-attachments/assets/1ab12800-ddc2-452f-b495-58e5bc1ad7c3)
+![honeyflow-thumbnail](https://github.com/user-attachments/assets/406cabae-46ef-47b6-8ded-cbef3271588e)
+
 끈적끈적 꿀처럼 이루어지는 협업 지식 관리 툴 🍯
 
 <br />
