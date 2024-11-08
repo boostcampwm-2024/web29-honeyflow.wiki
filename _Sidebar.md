@@ -8,6 +8,7 @@
 ### DOCS
 * [🍯 서비스 개요(ToBe Added)](서비스-개요)
 * [🖥️ 와이어프레임](https://www.figma.com/design/Uewm0B9ooTzIyN1pY9ZFVl/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=1d79d2yie33koahH-1)
+* [📝 개발일지](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
 
 ### PRESENTATION
 * [Week1 기획공유](https://www.figma.com/slides/1IVb6FeSzYntr7dMT2rMOa/%EB%8D%B0%EB%AA%A8-week1?node-id=1-545&t=SDq55G51OTySXohj-1)
