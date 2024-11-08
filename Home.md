@@ -7,7 +7,7 @@
 
 <br />
 
-### Team Bzzzzz 🐝
+## Team Bzzzzz 🐝
 | J077 김현진 | J082 나희진 | J095 문지후 | J108 박병주 | J218 전호균 | 
 |---|---|---|---|---| 
 |![enter image description here](https://avatars.githubusercontent.com/u/127650598?v=4)|![enter image description here](https://avatars.githubusercontent.com/u/105726712?v=4)|![enter image description here](https://avatars.githubusercontent.com/u/157210807?v=4)|![enter image description here](https://avatars.githubusercontent.com/u/62245207?v=4)|![enter image description here](https://avatars.githubusercontent.com/u/4702412?v=4)|
