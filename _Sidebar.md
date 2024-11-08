@@ -3,6 +3,7 @@
 * [🤝 그라운드룰](그라운드룰)
 
 ### RULES
+* [⚒️ Git & Github 컨벤션](https://psychedelic-pumpkin-26b.notion.site/Git-GitHub-517a0a94079d4b7b8a714e0e47d0d387?pvs=4)
 
 ### DOCS
 * [🍯 서비스 개요(ToBe Added)](서비스-개요)
