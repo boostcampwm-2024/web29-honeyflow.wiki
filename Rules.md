@@ -1,18 +1,25 @@
 ## 🤝 Branch 전략
 > GitHub Flow에 dev 브랜치를 추가한 형태
 
-`feature/name` → PR → `dev-fe` / `dev-be` → `main`
+`feature/name` → PR → `dev` → `main`
 
 ### Branch 세부설명
-<img width="538" alt="branch-rule-table" src="https://github.com/user-attachments/assets/46162cbf-00d1-4bb1-81be-7a91857cc687">
+
+`main` | 즉각적으로 배포가 가능한 상태
+:---  | :--- 
+`dev` | `main` 브랜치에 올라가기 전에 기능을 합치고 문제가 있는지 점검
+`feature` / `fix` | `dev` 브랜치를 기준으로 생성 <br /> name은 기능 요약을 영어로 적절히 번역하여 적는다.
+| ( `docs` ) | 문서화 작업 용도 |
+
+
 
 
 ## 🤝 Commit Message
-<li><code>udacity</code>로 결정 (이모지 사용 X)</li>
-<li>커밋 메시지 한 줄만 봐도 <strong>명확히 이해</strong>할 수 있도록 적기 !</li>
-<li><strong>이슈 넘버</strong>는 버그 수정 혹은 이슈를 명시하고 싶을 때 추가</li>
-<li>한국어로 쓰기</li>
-</ul>
+- `udacity`로 결정 (이모지 사용 X)
+- 커밋 메시지 한 줄만 봐도 **명확히 이해**할 수 있도록 적기 !
+- **이슈 넘버**는 버그 수정 혹은 이슈를 명시하고 싶을 때 추가
+- 한국어로 쓰기
+
 <pre><code class="language-tsx">&lt;커밋_타입&gt;: &lt;수정사항_한줄_요약&gt; (&lt;#이슈넘버&gt;)
   │                           │
   │                           └─⫸ 버그 수정 혹은 이슈를 명시하고 싶을 때
