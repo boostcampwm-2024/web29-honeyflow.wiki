@@ -14,7 +14,8 @@
 
 ### PRESENTATION
 * [1️⃣ Week1 기획공유](https://www.figma.com/slides/1IVb6FeSzYntr7dMT2rMOa/%EB%8D%B0%EB%AA%A8-week1?node-id=1-545&t=SDq55G51OTySXohj-1)
-* [2️⃣ Week2 기획공유](https://www.figma.com/slides/svAQDjkuer1F5Y37KOjNRV/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=2002-329)
+* [2️⃣ Week2 발표자료](https://www.figma.com/slides/svAQDjkuer1F5Y37KOjNRV/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=2002-329)
+* [3️⃣ Week3 발표자료](https://www.figma.com/slides/00fgnzsvKNbxUBKlcqJAbF/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=6-26&t=JJ8rKtNIfYWkdrQw-1)
 
 ### 팀 회고
 * [팀 회고](https://www.figma.com/board/uO3WAeLL6HPZ2GhHQ20Pbf/%ED%9A%8C%EA%B3%A0?node-id=88-523&t=mpQmEvfJ2uvPu4an-1)
