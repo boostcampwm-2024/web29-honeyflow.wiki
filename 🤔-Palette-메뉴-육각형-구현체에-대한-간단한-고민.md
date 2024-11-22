@@ -1,4 +1,4 @@
-## 🐝 Palette UI 구현체로 고민
+## 🐝 Palette UI 구현체 고민
 <img src="https://github.com/user-attachments/assets/bbcfc8de-3e10-43e7-9e38-0d51a588c14b" width="300" height="300">
 <br/>  
 
