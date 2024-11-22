@@ -23,5 +23,6 @@
 * [3️⃣ Week3 발표자료](https://www.figma.com/slides/00fgnzsvKNbxUBKlcqJAbF/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=6-26&t=JJ8rKtNIfYWkdrQw-1)
 * [4️⃣ Week4 발표자료](https://www.figma.com/deck/3CIgntYkxPIyzEweAZStO7/4%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=2043-402&node-type=slide&viewport=-29307%2C-169%2C0.67&t=R26V3XwiLZv9SWp1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
 
-### 팀 회고
+### 스프린트
+* [데일리 스크럼](https://www.figma.com/board/7JJUHJszFtxUFas7Zj1arb/%F0%9F%8C%A4%EF%B8%8F-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC?node-id=0-1&t=E2Hp3050U1tkwxQE-1)
 * [팀 회고](https://www.figma.com/board/uO3WAeLL6HPZ2GhHQ20Pbf/%ED%9A%8C%EA%B3%A0?node-id=88-523&t=mpQmEvfJ2uvPu4an-1)
