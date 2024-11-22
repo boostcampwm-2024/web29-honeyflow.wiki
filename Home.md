@@ -1,11 +1,8 @@
-## 🐝 HoneyFlow 서비스 소개
-
 <div align="center">
 
 <img width="894" alt="HoneyFlowIntro" src="https://github.com/user-attachments/assets/f4602545-e068-448e-beb3-d276d9ecc360">
 
 <b>" Think Linked, Map Together "</b>
-
 
 그동안 야생에서 해왔던 학습 정리, 어렵지 않으셨나요? 😣
 
