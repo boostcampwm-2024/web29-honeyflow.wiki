@@ -12,6 +12,7 @@
 
 ### DEV-NOTES
 * [📝 개발일지](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
+* [몹프로그래밍으로 설계한 기본 컴포넌트](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EB%AA%B9%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9C%BC%EB%A1%9C-%EC%84%A4%EA%B3%84%ED%95%9C-%EA%B8%B0%EB%B3%B8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%9D%98-%EB%BC%88%EB%8C%80)
 
 
 ### PRESENTATION
