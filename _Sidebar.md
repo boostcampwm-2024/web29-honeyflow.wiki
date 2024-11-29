@@ -18,6 +18,7 @@
 * [🧱 몹프로그래밍으로 설계한 기본 컴포넌트](몹프로그래밍으로-설계한-기본-컴포넌트의-뼈대)
 * [🤔 Palette메뉴 육각형 구현체에 대한 간단한 고민](🤔-Palette-메뉴-육각형-구현체에-대한-간단한-고민)
 * [🧑‍💻 React에서 Y.js를 사용하기](React에서-Y.js를-사용하기)
+* [🤜 React에서 Dialog를 매끄럽게 관리하기](React에서-Dialog를-매끄럽게-관리하기)
 
 - [모든 개발일지](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
 
