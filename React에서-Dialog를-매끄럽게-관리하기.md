@@ -81,7 +81,7 @@ Context와 훅을 사용해서 명령적으로 사용하면서도, React 구조�
 
 외부 스토어를 직접 구현하기 정말 좋은, 내가 좋아하는 리액트의 훅이다.
 
-[[동시 편집 그래프 구현하기 (feat. Y.js, React)](https://www.notion.so/feat-Y-js-React-3de397fc9b3c44a696a5d1169a0b25c4?pvs=21)](https://www.notion.so/feat-Y-js-React-3de397fc9b3c44a696a5d1169a0b25c4?pvs=21) 
+[동시 편집 그래프 구현하기 (feat. Y.js, React)](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/React%EC%97%90%EC%84%9C-Y.js%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0) 
 
 위 글에서도, yjs의 반응성과 React의 렌더링 로직을 동기화하는 데 이 훅을 사용했다.
 
