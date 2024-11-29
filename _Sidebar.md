@@ -27,6 +27,7 @@
 * [2️⃣ Week2 발표자료](https://www.figma.com/slides/svAQDjkuer1F5Y37KOjNRV/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=2002-329)
 * [3️⃣ Week3 발표자료](https://www.figma.com/slides/00fgnzsvKNbxUBKlcqJAbF/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=6-26&t=JJ8rKtNIfYWkdrQw-1)
 * [4️⃣ Week4 발표자료](https://www.figma.com/deck/3CIgntYkxPIyzEweAZStO7/4%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=2043-402&node-type=slide&viewport=-29307%2C-169%2C0.67&t=R26V3XwiLZv9SWp1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
+* [5️⃣ Week5 발표자료](https://www.figma.com/deck/8CDvDc8L5kKsHLyBaTuBqE/5%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=6-26&t=Xxf4O9p249CgxLVT-1)
 
 ### 스프린트
 
