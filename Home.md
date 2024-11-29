@@ -1,5 +1,11 @@
+# HoneyFlow
+
+> Think Linked, Map Together
+> 
+> 끈적끈적 꿀처럼 이루어지는 협업 지식 관리 툴
+
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/f2778f80-2a2b-4d16-8606-73009876daee" width="720px" />
+  <img src="https://github.com/user-attachments/assets/e1de9700-8175-4c1f-aa64-adc568d7f444" width="512px" />
 </div>
 
 <br/>
@@ -7,9 +13,16 @@
 
 <div align="center">
 
-|🔗 바로가기|[📜 노션](https://psychedelic-pumpkin-26b.notion.site/HoneyFlow-12a9594041ea80fc9ae3d4cff0b6cc3a)|[🎨 피그마](https://www.figma.com/design/Uewm0B9ooTzIyN1pY9ZFVl/HoneyFlow-UI?t=rGVV4Pe2usnsTZUp-1)|[📚 Wiki](https://github.com/boostcampwm-2024/web29-honeyflow/wiki)|[🍯 배포 주소](http://www.honeyflow.life/)|
+|**🔗 바로가기**|[📜 노션](https://psychedelic-pumpkin-26b.notion.site/HoneyFlow-12a9594041ea80fc9ae3d4cff0b6cc3a)|[🎨 피그마](https://www.figma.com/design/Uewm0B9ooTzIyN1pY9ZFVl/HoneyFlow-UI?t=rGVV4Pe2usnsTZUp-1)|[📚 Wiki](https://github.com/boostcampwm-2024/web29-honeyflow/wiki)|[🍯 배포 주소](http://www.honeyflow.life/)|
 |:-:|:-:|:-:|:-:|:-:|
 
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/-NestJs-ea2845?style=flat-square&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black" />
+  <img src="https://img.shields.io/badge/Typescript-3178C6?style=flat-square&logo=Typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=Tailwind%20CSS&logoColor=white" />
 </div>
  
 <br/>   
