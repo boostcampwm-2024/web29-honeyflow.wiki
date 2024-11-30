@@ -20,6 +20,8 @@
 * [🧑‍💻 React에서 Y.js를 사용하기](React에서-Y.js를-사용하기)
 * [🤜 React에서 Dialog를 매끄럽게 관리하기](React에서-Dialog를-매끄럽게-관리하기)
 
+* [🐝 WebRTC, WebSocket, SocketIO 기술 선정의 근거와 이유](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/WebRTC,-WebSocket,-SocketIO-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95%EC%9D%98-%EA%B7%BC%EA%B1%B0%EC%99%80-%EC%9D%B4%EC%9C%A0)
+
 - [모든 개발일지](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
 
 ### PRESENTATION
