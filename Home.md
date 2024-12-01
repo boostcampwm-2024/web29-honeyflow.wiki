@@ -50,7 +50,7 @@
 
 ## 🐝 인프라 아키텍처 구조
 
-<img width="633" alt="image" src="https://github.com/user-attachments/assets/030c98a0-d295-42d6-af1f-d6396e233cd9">
+<img width="747" alt="image" src="https://github.com/user-attachments/assets/4b66a3b3-2494-4a40-ad14-3674405424c5">
 
 ## 🐝 팀 소개 
 
