@@ -5,26 +5,21 @@
 > 끈적끈적 꿀처럼 이루어지는 협업 지식 관리 툴
 
 <div align="center">
-
-[서비스 바로가기](https://www.honeyflow.life)
-
+  <img src="https://github.com/user-attachments/assets/bb536ea4-37c9-4436-b2a1-618f6caa491a" width="512px" />
 </div>
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/e1de9700-8175-4c1f-aa64-adc568d7f444" width="512px" />
-</div>
-
-<br/>
 <br/>
 
 <div align="center">
 
 ### 🔗 바로가기
 
-|[📜 노션](https://psychedelic-pumpkin-26b.notion.site/HoneyFlow-12a9594041ea80fc9ae3d4cff0b6cc3a)|[🎨 피그마](https://www.figma.com/design/Uewm0B9ooTzIyN1pY9ZFVl/HoneyFlow-UI?t=rGVV4Pe2usnsTZUp-1)|[📚 Wiki](https://github.com/boostcampwm-2024/web29-honeyflow/wiki)|[🍯 배포 주소](http://www.honeyflow.life/)|
+|[📜 노션](https://psychedelic-pumpkin-26b.notion.site/HoneyFlow-12a9594041ea80fc9ae3d4cff0b6cc3a)|[🎨 피그마](https://www.figma.com/design/Uewm0B9ooTzIyN1pY9ZFVl/HoneyFlow-UI?t=rGVV4Pe2usnsTZUp-1)|[📚 위키](https://github.com/boostcampwm-2024/web29-honeyflow/wiki)|[🍯 배포 주소](http://www.honeyflow.life/)|
 |:-:|:-:|:-:|:-:|
 
 </div>
+
+<br/>
 
 <div align="center">
 
@@ -52,6 +47,8 @@
 [![Slack](https://img.shields.io/badge/Slack-4A154B?logo=Slack&logoColor=ffffff)](#)
  
 </div>
+
+<br/>
 
 ## 🐝 프로젝트 개요
 
