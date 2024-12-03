@@ -1,4 +1,4 @@
-### 문제 정의: 메뉴 표시 애니메이션
+## 문제 정의: 메뉴 표시 애니메이션
 
 ![스크린샷 2024-11-15 오후 1 23 08](https://github.com/user-attachments/assets/495920d6-8bbb-4e60-b188-00e1d94f90ad)
 
@@ -6,13 +6,13 @@
 
 일단 해결해야하는 문제를 정의해보겠습니다. `palette menu` 컴포넌트는 각 버튼이 육각형 SVG로 이루어져 있습니다. 제가 해야할 일은 원 모양의 SVG를 선언해주고 육각형 SVG로 자연스럽게 변하는 모션을 만들면 됩니다.
 
-### CSS Transition을 써볼까요?
+## CSS Transition을 써볼까요?
 
 처음으로 시도했던 방법은 CSS Transition 속성을 이용하는 방향이었습니다. 육각형은 SVG 내에서 `Polygon` 속성으로 정의되고 있는데, 모션 연결을 하기 위해서 `Path`로 변환해주었습니다. 이때 Path 내에서 어떻게 그려질지를 정의해주는 속성이 `d` 속성인데, transition을 `d`에 걸어주면 자연스러운 변경이 되지 않을까 생각했습니다.
 
 하지만 아쉽게도 transition은 `d` 속성을 지원해주지 않았습니다. (참고: [CSS Animations and Transitions on SVG Attributes](https://dev.w3.org/SVG/proposals/css-animation/animation-proposal.html))
 
-### 처음 만난 animate
+## 처음 만난 animate
 
 SVG에 사용가능한 애니메이션을 찾던중 `animate` 속성을 사용한 예제를 발견했습니다. `animiate` 는 svg 내에서 속성으로써 사용이 가능하고, SMIL 애니메이션 기술을 사용합니다. 별도의 CSS나 JS 없이도 애니메이션을 정의해줄 수 있는 XML 기반 정의를 할 수 있습니다.
 
@@ -35,7 +35,7 @@ css의 `keyframes`와 같은 역할을 하는 `keytimes`를 사용할 수 있으
 
 ![ohno1](https://github.com/user-attachments/assets/d724909c-2367-45c8-a35f-78ad9dc5c127)
 
-### 내 애니메이션만 부드럽지 않은 이유
+## 내 애니메이션만 부드럽지 않은 이유
 
 하지만 다른 예제들을 보면 분명히 `animate` 속성을 사용하면서 부드럽게 트랜지션을 하고 있는 것을 발견할 수 있었습니다. 더 찾아본 결과, 부드러운 트랜지션이 지원되려면 svg path가 특정 조건을 충족해야 했습니다.
 
@@ -61,7 +61,7 @@ const d = `
 
 ![ohyes](https://github.com/user-attachments/assets/20c2bcd0-0f9b-498c-a014-a7e96696b7b9)
 
-### 마치며
+## 마치며
 
 애니메이션을 구현할 때, 복잡한 애니메이션을 구현해야하는 서비스가 아니라면 SVG 관련 내장 기술을 통해서 용이하게 모핑을 구현해볼 수 있었습니다. 특히 `path d` 속성에 변화를 줘야하는 경우가 아닌 경우, `rx` , `ry` 를 다루는 경우에는 더 쉽게 구현할 수 있습니다.
 
@@ -69,7 +69,7 @@ const d = `
 
 만약 인터랙션 요구사항이 더 많고 복잡해지는 경우, 라이브러리를 도입하는 것이 팀의 생산성에 도움이 될 수 있기 때문에 문제 상황을 잘 판단하는 것이 좋다고 느꼈습니다.
 
-### References
+## References
 
 - https://stackoverflow.com/questions/32729752/css-transition-animation-doesnt-work-on-svg-paths-d-attribute-change
 - [[SVG animation with SMIL - SVG: Scalable Vector Graphics | MDN](https://developer.mozilla.org/en-US/docs/Web/SVG/SVG_animation_with_SMIL)](https://developer.mozilla.org/en-US/docs/Web/SVG/SVG_animation_with_SMIL)
