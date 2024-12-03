@@ -2,6 +2,7 @@
 
 * [🐝 팀 노션](https://psychedelic-pumpkin-26b.notion.site/HoneyFlow-12a9594041ea80fc9ae3d4cff0b6cc3a?pvs=4)
 * [🤝 그라운드 룰](그라운드-룰)
+* [📋 회의록](https://psychedelic-pumpkin-26b.notion.site/1339594041ea8111a00dec11f950a2fe)
 
 ### RULES
 
