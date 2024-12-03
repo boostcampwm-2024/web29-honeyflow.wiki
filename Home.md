@@ -25,7 +25,6 @@
 
 ### 💻 기술 스택
 
-
 [![pnpm](https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=fff)](#)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
@@ -85,6 +84,10 @@
 <img alt="Cowork-space" src="https://github.com/user-attachments/assets/430d49be-db25-447c-81ec-8465e78f2e18" width="384" height="218" />
 <img alt="Cowork-note" src="https://github.com/user-attachments/assets/55628d20-5cc5-409a-ad68-8d44f275c642" width="384" height="218" />
 
+
+<br/>
+
+
 ## 🐝 우리만의 해결 경험
 
 ### 기술 선택 근거
@@ -119,6 +122,10 @@ CRDT(Conflict-free Replicated Data Type)를 기반으로 한 협업 라이브러
 
 Docker를 활용해 환경을 동일하게 유지하며 CI/CD 파이프라인을 구성했어요. 개발 단계에서는 Docker-compose를 사용해 API 서버를 모의 운영했고, 이전 버전으로 복구할 수 있는 시스템을 만들어 안정성과 생산성을 높였어요.
 
+
+<br/>
+
+
 ## 🐝 디렉토리 구조
 
 ```
@@ -139,9 +146,17 @@ Docker를 활용해 환경을 동일하게 유지하며 CI/CD 파이프라인을
 └── 📄 tsconfig.json
 ```
 
+
+<br/>
+
+
 ## 🐝 인프라 아키텍처 구조
 
 <img width="747" alt="image" src="https://github.com/user-attachments/assets/4b66a3b3-2494-4a40-ad14-3674405424c5">
+
+
+<br/>
+
 
 ## 🐝 팀 소개 
 
