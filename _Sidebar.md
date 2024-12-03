@@ -9,7 +9,7 @@
 
 ### DOCS
 
-* [🍯 서비스 개요(ToBe Added)](서비스-개요)
+* [🍯 서비스 개요](서비스-개요)
 * [🖥️ 와이어프레임](https://www.figma.com/design/Uewm0B9ooTzIyN1pY9ZFVl/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=1d79d2yie33koahH-1)
 * [⛑️ 인프라 아키텍쳐](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
 * [🗂️ 프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/211)
