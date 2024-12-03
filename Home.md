@@ -52,9 +52,19 @@
 
 ## 🐝 프로젝트 개요
 
-Honeyflow는 자연스러운 인터랙션 및 애니메이션과 함께 문서를 그래프 형태로 구조화할 수 있는 협업 지식 관리 도구예요.
+<br/>
 
-## 🐝 주요 기능
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/c4f6bd93-329c-4d42-b4bb-a02de0434d2b" width="512px" />
+</div>
+
+
+## 🐝 주요 기능 소개
+
+**Honeyflow**는 자연스러운 인터랙션 및 애니메이션과 함께 문서를 그래프 형태로 구조화할 수 있는 협업 지식 관리 도구예요.
+
+이제 Honeyflow의 주요 기능들이 실제로 어떻게 동작하는지, 동작 화면과 함께 소개할게요!
+
 
 ### 스페이스
 
