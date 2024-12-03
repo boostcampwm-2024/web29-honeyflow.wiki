@@ -1,10 +1,11 @@
+### 개요
 저희는 협업 프로그래밍을 위해 WebSocket 방식을 사용하였습니다.
 
 이러한 WebSocket을 사용하기 위해 nest에서 지원하는 GateWay를 이용하여 구현하였습니다.
 
 초기 로직은 다음과 같습니다.
 
-V1
+### V1
 <img width="721" alt="v1" src="https://github.com/user-attachments/assets/5eb7353e-860d-4960-9e5a-05b3632cc6fe">
 
 
@@ -29,11 +30,12 @@ MongoDB는 비정형데이터를 다루는데 유리한 측면이 있습니다.
 
 
 읽기를 천번 반복하는 로직에서 약 2배 정도의 차이를 나타냅니다.
-
+### 읽기 성능 비교
 
 <img width="445" alt="readnote" src="https://github.com/user-attachments/assets/62ddde52-e607-45fd-9086-584358929bc1">
 <img width="445" alt="readspace" src="https://github.com/user-attachments/assets/aeb7b535-cb11-473b-8efa-ffeaac7751bc">
 
+### 쓰기 성능 비교
 
 쓰기에서는 약 6배 정도의 차이가 납니다. 
 
