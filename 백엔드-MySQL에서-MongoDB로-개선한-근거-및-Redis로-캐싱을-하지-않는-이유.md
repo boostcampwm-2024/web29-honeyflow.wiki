@@ -31,13 +31,13 @@ MongoDB는 비정형데이터를 다루는데 유리한 측면이 있습니다.
 읽기를 천번 반복하는 로직에서 약 2배 정도의 차이를 나타냅니다.
 
 
-<img width="450" alt="readnote" src="https://github.com/user-attachments/assets/62ddde52-e607-45fd-9086-584358929bc1">
-<img width="450" alt="readspace" src="https://github.com/user-attachments/assets/aeb7b535-cb11-473b-8efa-ffeaac7751bc">
+<img width="445" alt="readnote" src="https://github.com/user-attachments/assets/62ddde52-e607-45fd-9086-584358929bc1">
+<img width="445" alt="readspace" src="https://github.com/user-attachments/assets/aeb7b535-cb11-473b-8efa-ffeaac7751bc">
 
 
 쓰기에서는 약 6배 정도의 차이가 납니다. 
-<img width="450" alt="writespace" src="https://github.com/user-attachments/assets/985ffa4e-2068-4fa0-b097-1eb79f0cffa5">
-<img width="450" alt="writenote" src="https://github.com/user-attachments/assets/d1fb7798-32cd-489f-9ced-62ec402f4702">
+<img width="445" alt="writespace" src="https://github.com/user-attachments/assets/985ffa4e-2068-4fa0-b097-1eb79f0cffa5">
+<img width="445" alt="writenote" src="https://github.com/user-attachments/assets/d1fb7798-32cd-489f-9ced-62ec402f4702">
 
 이러한 결과를 발생하는 원인은 MySQL과 MongoDB의 내부 동작 차이에 있습니다. 
 
