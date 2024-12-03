@@ -24,10 +24,10 @@
 * [🥛 동시편집 마크다운 에디터 구현기](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%F0%9F%A5%9B-%EB%8F%99%EC%8B%9C%ED%8E%B8%EC%A7%91-%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EC%97%90%EB%94%94%ED%84%B0-%EA%B5%AC%ED%98%84%EA%B8%B0)
 * [👩‍🚀 Konva.js로 스페이스 줌 기능 구현하기](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%9A%80-Konva.js%EB%A1%9C-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%A4%8C-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 * [🧱 몹프로그래밍으로 설계한 기본 컴포넌트](몹프로그래밍으로-설계한-기본-컴포넌트의-뼈대)
-* [🐝 백엔드 MySQL에서 MongoDB로 개선한 근거 및 Redis로 캐싱을 하지 않는 이유](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-%EC%9D%BC%EC%A7%80)
+* [💨 백엔드 MySQL에서 MongoDB로 개선한 근거 및 Redis로 캐싱을 하지 않는 이유](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-%EC%9D%BC%EC%A7%80)
 * [✨ 인터랙션 구현기: 홀드, 그리고 이동](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%E2%9C%A8-%EC%9D%B8%ED%84%B0%EB%9E%99%EC%85%98-%EA%B5%AC%ED%98%84%EA%B8%B0:-%ED%99%80%EB%93%9C,-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EC%9D%B4%EB%8F%99)
 * [🔬 FPS 테스트로 성능 최적화 고민 해결하기](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%F0%9F%94%AC-FPS-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94-%EA%B3%A0%EB%AF%BC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
-* [CI-CD-개선-경험-및-Docker‐compose-활용](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/CI-CD-%EA%B0%9C%EC%84%A0-%EA%B2%BD%ED%97%98-%EB%B0%8F-Docker%E2%80%90compose-%ED%99%9C%EC%9A%A9)
+* [🐳 CI-CD-개선-경험-및-Docker‐compose-활용](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/CI-CD-%EA%B0%9C%EC%84%A0-%EA%B2%BD%ED%97%98-%EB%B0%8F-Docker%E2%80%90compose-%ED%99%9C%EC%9A%A9)
 - [> 모든 개발일지 확인하기](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
 
 ### PRESENTATION
