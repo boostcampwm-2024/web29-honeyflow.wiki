@@ -74,7 +74,7 @@
 
 ### 서브스페이스
 
-> 각 그래프 구조는 다른 그래프 구조를 일종의 '폴더'처럼 관리할 수 있습니다.
+> 각 그래프 구조는 다른 그래프 구조를 일종의 '폴더'처럼 관리할 수 있어요.
 
 <img alt="Subspace" src="https://github.com/user-attachments/assets/f4150946-fa86-4175-aac7-a56bcfb32793" width="512" />
 
