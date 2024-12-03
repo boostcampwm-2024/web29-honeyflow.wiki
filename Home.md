@@ -75,7 +75,10 @@ Honeyflow는 자연스러운 인터랙션 및 애니메이션과 함께 문서�
 
 > 각 문서들 간의 구조와 그 속에 쓰이는 내용을 함께 편집할 수 있어요.
 
-<img alt="Cowork" src="https://github.com/user-attachments/assets/79527552-3aa7-4c1d-9c7f-373e566de737" width="512" />
+<img alt="Cowork-space" src="https://github.com/user-attachments/assets/430d49be-db25-447c-81ec-8465e78f2e18" width="512" /> <br/>
+<img alt="Cowork-note" src="https://github.com/user-attachments/assets/55628d20-5cc5-409a-ad68-8d44f275c642" width="512" />
+
+
 
 ## 🐝 디렉토리 구조
 
