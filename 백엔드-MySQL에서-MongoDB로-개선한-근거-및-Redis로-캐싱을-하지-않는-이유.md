@@ -36,6 +36,7 @@ MongoDB는 비정형데이터를 다루는데 유리한 측면이 있습니다.
 
 
 쓰기에서는 약 6배 정도의 차이가 납니다. 
+
 <img width="445" alt="writespace" src="https://github.com/user-attachments/assets/985ffa4e-2068-4fa0-b097-1eb79f0cffa5">
 <img width="445" alt="writenote" src="https://github.com/user-attachments/assets/d1fb7798-32cd-489f-9ced-62ec402f4702">
 
