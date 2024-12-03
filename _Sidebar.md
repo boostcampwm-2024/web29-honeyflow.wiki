@@ -26,7 +26,7 @@
 * [🐝 백엔드 MySQL에서 MongoDB로 개선한 근거 및 Redis로 캐싱을 하지 않는 이유](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-%EC%9D%BC%EC%A7%80)
 * [✨ 인터랙션 구현기: 홀드, 그리고 이동](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%E2%9C%A8-%EC%9D%B8%ED%84%B0%EB%9E%99%EC%85%98-%EA%B5%AC%ED%98%84%EA%B8%B0:-%ED%99%80%EB%93%9C,-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EC%9D%B4%EB%8F%99)
 
-- [모든 개발일지](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
+- [> 모든 개발일지 확인하기](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
 
 ### PRESENTATION
 
@@ -35,8 +35,3 @@
 * [3️⃣ Week3 발표자료](https://www.figma.com/slides/00fgnzsvKNbxUBKlcqJAbF/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=6-26&t=JJ8rKtNIfYWkdrQw-1)
 * [4️⃣ Week4 발표자료](https://www.figma.com/deck/3CIgntYkxPIyzEweAZStO7/4%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=2043-402&node-type=slide&viewport=-29307%2C-169%2C0.67&t=R26V3XwiLZv9SWp1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
 * [5️⃣ Week5 발표자료](https://www.figma.com/deck/8CDvDc8L5kKsHLyBaTuBqE/5%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=6-26&t=Xxf4O9p249CgxLVT-1)
-
-### 스프린트
-
-* [📅 데일리 스크럼](https://www.figma.com/board/7JJUHJszFtxUFas7Zj1arb/%F0%9F%8C%A4%EF%B8%8F-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC?node-id=0-1&t=E2Hp3050U1tkwxQE-1)
-* [🗃️ 팀 회고](https://www.figma.com/board/uO3WAeLL6HPZ2GhHQ20Pbf/%ED%9A%8C%EA%B3%A0?node-id=88-523&t=mpQmEvfJ2uvPu4an-1)
