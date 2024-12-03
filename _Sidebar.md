@@ -28,6 +28,7 @@
 * [📱 모바일 환경을 위한 노드.간선 조작 기능을 지원해보자](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EB%AA%A8%EB%B0%94%EC%9D%BC-%ED%99%98%EA%B2%BD%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%85%B8%EB%93%9C.%EA%B0%84%EC%84%A0-%EC%A1%B0%EC%9E%91-%EA%B8%B0%EB%8A%A5%EC%9D%84-%EC%A7%80%EC%9B%90%ED%95%B4%EB%B3%B4%EC%9E%90)
 * [🧱 몹프로그래밍으로 설계한 기본 컴포넌트](몹프로그래밍으로-설계한-기본-컴포넌트의-뼈대)
 * [💨 백엔드 MySQL에서 MongoDB로 개선한 근거 및 Redis로 캐싱을 하지 않는 이유](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-MySQL%EC%97%90%EC%84%9C-MongoDB%EB%A1%9C-%EA%B0%9C%EC%84%A0%ED%95%9C-%EA%B7%BC%EA%B1%B0-%EB%B0%8F-Redis%EB%A1%9C-%EC%BA%90%EC%8B%B1%EC%9D%84-%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+* [🪄 우여곡절 재탄생한 Gooey 인터랙션](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EC%9A%B0%EC%97%AC%EA%B3%A1%EC%A0%88-%EC%9E%AC%ED%83%84%EC%83%9D%ED%95%9C-Gooey-%EC%9D%B8%ED%84%B0%EB%9E%99%EC%85%98)
 * [✨ 인터랙션 구현기: 홀드, 그리고 이동](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%E2%9C%A8-%EC%9D%B8%ED%84%B0%EB%9E%99%EC%85%98-%EA%B5%AC%ED%98%84%EA%B8%B0:-%ED%99%80%EB%93%9C,-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EC%9D%B4%EB%8F%99)
 
 - [> 모든 개발일지 확인하기](https://psychedelic-pumpkin-26b.notion.site/3dde030a536943ccb00bf23dc6e0f17e?v=4febe33324d24b11bec471d1b9e34749&pvs=4)
