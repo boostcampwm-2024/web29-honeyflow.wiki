@@ -2,17 +2,16 @@
 
 * [🐝 팀 노션](https://psychedelic-pumpkin-26b.notion.site/HoneyFlow-12a9594041ea80fc9ae3d4cff0b6cc3a?pvs=4)
 * [🤝 그라운드 룰](그라운드-룰)
+* 데일리 스크럼
 * [📋 회의록](https://psychedelic-pumpkin-26b.notion.site/1339594041ea8111a00dec11f950a2fe)
-
-### RULES
-
 * [⚒️ Git & Github 컨벤션](https://psychedelic-pumpkin-26b.notion.site/Git-GitHub-517a0a94079d4b7b8a714e0e47d0d387?pvs=4)
 
 ### DOCS
 
 * [🍯 서비스 개요(ToBe Added)](서비스-개요)
 * [🖥️ 와이어프레임](https://www.figma.com/design/Uewm0B9ooTzIyN1pY9ZFVl/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=1d79d2yie33koahH-1)
-* [⛑️인프라 아키텍쳐](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
+* [⛑️ 인프라 아키텍쳐](https://github.com/boostcampwm-2024/web29-honeyflow/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
+* [🗂️ 프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/211)
 
 ### DEV-NOTES
 
