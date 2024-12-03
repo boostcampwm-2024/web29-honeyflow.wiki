@@ -71,7 +71,7 @@ private async setYSpace(ydoc: Y.Doc, parsedSpace) {
 Y.Array와 Y.Text 등 Yjs에서 제공하는 다양한 데이터타입이 존재하였지만 각기 다른 간선의 수정 삭제와 노드의 위치 표현 각각 노드의 관리를 위해 Map 이라는 자료형을 중첩으로 사용하는 방식을 채택하게 되었습니다.
 
 ### 데이터 동기화 구현
-```
+```ts
 try {
   if (type === 'note') {
     this.logger.debug(`노트 데이터 가져오기 시작 - id: ${id}`);
@@ -86,4 +86,5 @@ try {
       );
       Y.applyUpdate(ydoc, updates);
 ```
+
 텍스트 편집을 위해서는 ProseMirror 기반의 Milkdown 에디터를 선택하여 Yjs와 통합했으며, Milkdown의 마크다운 편집 기능을 Yjs의 데이터 구조로 변환하여 실시간 협업 편집이 가능하도록 구현했습니다.
