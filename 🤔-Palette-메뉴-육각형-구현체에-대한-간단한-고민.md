@@ -1,8 +1,11 @@
 ## 🐝 Palette UI 구현체 고민
 <img src="https://github.com/user-attachments/assets/bbcfc8de-3e10-43e7-9e38-0d51a588c14b" width="300" height="300">
 <br/>  
+<br/>  
 
-  
+Palette는 노드를 생성하기 전에, 노드의 타입을 결정하기 위해 표시되는 메뉴를 의미한다.
+Palette에 대한 요구사항은 다음과 같다.
+
 - 캔버스로 그린 노드가 “드롭”했을 때 표시되어야 함.
 - 펼쳐지는 애니메이션을 적용할 수 있어야 함.
 - 옵션들이 매번 달라질 수 있음. (개수가 변해도 옵션들의 위치가 자연스럽게 배치될 수 있어야 함)  
