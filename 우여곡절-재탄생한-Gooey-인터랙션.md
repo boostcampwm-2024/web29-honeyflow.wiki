@@ -1,19 +1,11 @@
 # 우여곡절 재탄생한 Gooey
 
-키워드: 구현
-상태: 작성 중 🔥
-생성 일시: 2024년 11월 21일 오후 9:38
-작성자: 문지후
+📌 그동안의 변화과정과 맥락 참고
+- [Gooey 애니메이션, 어떻게 구현할 것인가?](https://www.notion.so/Gooey-5da280be0d544db8a511ebb05a01a72e?pvs=21)   
+- [Canvas 위에서 Filter로 Gooey 애니메이션 구현.. 우당탕탕](https://www.notion.so/Canvas-Filter-Gooey-09c38deb9b9948ccba38e5ed5ef3dfb2?pvs=21)  
+- [Konva를 통해 Canvas 구조 잡기](https://www.notion.so/Konva-Canvas-e5b647272a3143a7a009a85fdfbd3217?pvs=21) 
 
-<aside>
-📌
-
-**참고
-[Gooey 애니메이션, 어떻게 구현할 것인가?](https://www.notion.so/Gooey-5da280be0d544db8a511ebb05a01a72e?pvs=21)** 
-[Canvas 위에서 Filter로 Gooey 애니메이션 구현.. 우당탕탕](https://www.notion.so/Canvas-Filter-Gooey-09c38deb9b9948ccba38e5ed5ef3dfb2?pvs=21) 
-[Konva를 통해 Canvas 구조 잡기](https://www.notion.so/Konva-Canvas-e5b647272a3143a7a009a85fdfbd3217?pvs=21) 
-
-</aside>
+<br/>
 
 ## 🐝 구현 기본 아이디어
 
@@ -23,17 +15,21 @@
 
 *(인터랙션 구현 방식이 변경된 이유는 위의 [Konva를 통해 Canvas 구조 잡기 링크](https://www.notion.so/Gooey-0621f6134cb546f4a6213847d274599c?pvs=21) 참고 바람)*
 
+  
 핵심은 두 노드 사이의 적절한 조절점을 두고. 이를 기반으로 한 곡선 2개를 그리면 된다.
-
 이때 [Bezier 곡선](https://ko.javascript.info/bezier-curve)을 활용할 수 있다. 두 원의 중심으로부터 시작점, 끝점, 조절점을 잘 계산해내면 노드가 떨어진 거리에 맞춰서 편리하게 곡선을 그릴 수 있기 때문이다.
 
-![image](https://github.com/user-attachments/assets/59616bbd-f9d7-49c4-95ee-fd129cb4fca7)
+<br/>
+<img src="https://github.com/user-attachments/assets/59616bbd-f9d7-49c4-95ee-fd129cb4fca7" width="400" height="200" />
 
-
+<br/>
+<br/>
+  
 ## 🐝 구현 흐름과 몇 가지 핵심 이슈
 
 ---
-![image](https://github.com/user-attachments/assets/95be0525-2824-48b4-a1af-4d8bcc8cfb8a)
+<img width="716" alt="image" src="https://github.com/user-attachments/assets/58503564-4396-478a-9824-cc7c25429b63">
+
 
 
 기본적으로 노드 생성은 Palette 메뉴에서 타입을 선택하기까지 **위의 4가지 단계**를 거친다.
@@ -43,13 +39,16 @@
 3. 두 노드가 겹쳐져 있지 않으면 끈적이 연결부(: GooeyConnection) 표시
 4. 새로운 가짜 노드(: Gooey노드)를 드롭하면 해당 좌표에 Palette 메뉴 표시
 
+  
+<br/> 
+  
 ### Drag 시작한 노드가 드래그되면 안됨!
 
-첫 번째 난관은 **드래그 이벤트**를 핸들링하는 것이었다.
-
-기존 노드에서 발생한 Drag 이벤트를 기반으로 핸들러들을 사용하기 위해서는, 노드에 `draggable` 속성을 줘야 했다. *(Konva에서 제공하는 Konva Node에 적용할 수 있는 기본 속성이다)*
+첫 번째 난관은 **드래그 이벤트**를 핸들링하는 것이었다. 기존 노드에서 발생한 Drag 이벤트를 기반으로 핸들러들을 사용하기 위해서는, 노드에 `draggable` 속성을 줘야 했다. *(Konva에서 제공하는 Konva Node에 적용할 수 있는 기본 속성이다)*
 
 그런데 draggable 속성을 주면 실제 노드가 드래그되면서 같이 이동해버린다. 노드 생성과정에서는 Gooey Node만 움직여야 한다.
+  
+<br/>
 
 **여러 가지 선택지**가 있다. draggable 속성을 유지하는 것은 불가피하다.
 
@@ -58,7 +57,9 @@
 
 **`2번째 방식`을 선택했다.** 이유는 노드 생성, 간선 생성 등 드래그를 기반으로 해서 동작하는 기능들이 많은데 Stage에 이벤트를 넘겼다가 다시 해제하는 등의 로직을 포함할 경우, 태스크를 나눠서 개발하면 복잡해질 수도 있겠다고 생각했다. dragBoundFunc를 사용하면 실제로 노드가 드래그 되어야할 때만 범위 정의 함수를 바꾸면 되기에 간단해보였다.
 
+<br/>
 공식문서의 정의는 다음과 같다.
+  
 
 ```jsx
 // get drag bound function
@@ -75,7 +76,7 @@ node.dragBoundFunc(function(pos){
 });
 ```
 
-중요한 부분은 **“절대 위치”**를 반환해야 한다는 점이었다.
+중요한 부분은 “절대 위치”를 반환해야 한다는 점이었다.
 
 node 데이터들은 화면의 정중앙을 (0,0)으로 가지는 상대좌표가 기본값이므로, 이를 다시 보정하는 작업이 필요했다. 따라서 아래와 같이 `stageSize.xx / 2`를 더해준다.
 
@@ -100,6 +101,10 @@ function dragBoundFunc(this: Konva.Node) {
     return this.absolutePosition();
 }
 ```
+  
+<br/>
+<br/>
+  
 
 ### 거리에 따라 부드러운 Bezier 곡선 만들기
 
@@ -116,7 +121,8 @@ function dragBoundFunc(this: Konva.Node) {
 
 <img width="714" alt="image" src="https://github.com/user-attachments/assets/0ab64fd8-f46c-40dd-b50d-6ef1c5e9506c">
 
-
+<br/> 
+  
 이를 위해 조절점의 위치가 너무 멀어지지 않도록 가중치 값을 활용했다. [거리의 절반], [노드 지름] 중 더 작은 값을 택하여 활용한다. (1.3은 직접 곡선을 확인하면서 적절한 곡률을 보이는 값을 찾았다)
 
 ```tsx
@@ -128,6 +134,10 @@ const ctrl1 = {
   };
 ```
 
+<br/>
+<br/>
+    
+
 ### 시작점.끝점에 대해
 
 베지어 곡선의 시작점.끝점을 정의하는 방식도 변경하였다. 기존 방식에서는 [두 노드의 중심점을 이은 직선]과 [수직을 이루는 두 개의 할선]을 기준으로 정의했다. 이것도 충분했지만 문제는 곡선의 시작이 원의 중간지점에서부터 시작하여 약간의 부자연스러움이 있었다. 
@@ -136,14 +146,15 @@ const ctrl1 = {
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/76684b38-fafb-405b-932a-a52ca4d11262">
 
+<br/>
+<br/>
+    
 
 ## 🍯 돌아보기
 
 이렇게 많은 수학적 연산이 있어도 성능이 확연히 떨어지는 것을 방지할 수 있는 이유는 Canvas 덕분이다. 복잡한 수학 연산이 많더라도 최종적으로는 하나의 Canvas Context에 그려지기 때문이다.
 
 ```tsx
-typescript
-Copy
 <Shape
   sceneFunc={(context) => {
 // 모든 계산과 그리기가 하나의 Context 내에서 처리됨
