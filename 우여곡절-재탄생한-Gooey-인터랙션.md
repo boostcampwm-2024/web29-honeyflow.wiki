@@ -129,8 +129,8 @@ function dragBoundFunc(this: Konva.Node) {
 const controlDistance = Math.min(distance * 0.5, NODE_RADIUS * 2);
 ...
 const ctrl1 = {
-    x: startPosition.x + Math.cos(angle) * **controlDistance * 1.3**,
-    y: startPosition.y + Math.sin(angle) * **controlDistance * 1.3**,
+    x: startPosition.x + Math.cos(angle) * controlDistance * 1.3,
+    y: startPosition.y + Math.sin(angle) * controlDistance * 1.3,
   };
 ```
 
