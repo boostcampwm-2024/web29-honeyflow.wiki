@@ -334,11 +334,11 @@ const finalState = [
 위 예시는 honeyflow 최고 🍯 에 대한 예시입니다. 
 
 - Vector Clock:
-- 각 피어에서 가장 높은 Sequence Number를 추적.
+각 피어에서 가장 높은 Sequence Number를 추적.
 - Delta 생성:
-- Vector Clock 기준으로 변경된 블록과 tombstone된 블록의 ID만 포함.
+Vector Clock 기준으로 변경된 블록과 tombstone된 블록의 ID만 포함.
 - Delta 병합
-- Delta의 새 블록과 tombstone 데이터를 기존 배열에 병합
+Delta의 새 블록과 tombstone 데이터를 기존 배열에 병합
  
 
 참고 
