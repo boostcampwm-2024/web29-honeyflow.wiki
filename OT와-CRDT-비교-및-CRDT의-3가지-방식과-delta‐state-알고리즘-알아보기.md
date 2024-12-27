@@ -48,9 +48,13 @@ OT의 동작 방식은 다음과 같습니다:
 
 CRDT는 변경사항을 순서와 상관없이 처리하면서도 동일한 최종 상태를 보장합니다. 
 
-OT가 인덱스로 이러한 부분을 관리하는 반면, CRDT는 각 개체에 유니크한 값을 부여하여 충돌을 방지합니다. 특히 분산 시스템에서 유용하며, 네트워크 지연이나 일시적인 장애가 있는 환경에서도 일관된 데이터 상태를 유지할 수 있습니다.
+OT가 인덱스로 이러한 부분을 관리하는 반면, CRDT는 각 개체에 유니크한 값을 부여하여 충돌을 방지합니다. 
 
-대표적인 예시로는 Figma가 있습니다. [Figma의 동시 편집 구현](https://www.figma.com/blog/how-figmas-multiplayer-technology-works/)을 참고할 수 있습니다.
+특히 분산 시스템에서 유용하며, 네트워크 지연이나 일시적인 장애가 있는 환경에서도 일관된 데이터 상태를 유지할 수 있습니다.
+
+대표적인 예시로는 Figma가 있습니다. 
+
+[Figma의 동시 편집 구현](https://www.figma.com/blog/how-figmas-multiplayer-technology-works/)을 참고할 수 있습니다.
 
 #### CRDT의 종류
 
@@ -106,7 +110,9 @@ OT가 인덱스로 이러한 부분을 관리하는 반면, CRDT는 각 개체�
 
 ### Delta State CRDT를 구현하는 다양한 알고리즘
 
-협업 텍스트 편집을 위한 CRDT 알고리즘은 RGA, Logoot/LSEQ, Woot, YATA 등 다양하게 존재합니다. 이 중에서 저희는 YATA 알고리즘을 기반으로 한 Yjs 라이브러리를 선택했습니다. 이제 YATA 알고리즘의 동작 방식을 자세히 살펴보겠습니다.
+협업 텍스트 편집을 위한 CRDT 알고리즘은 RGA, Logoot/LSEQ, Woot, YATA 등 다양하게 존재합니다. 
+
+이 중에서 저희는 YATA 알고리즘을 기반으로 한 Yjs 라이브러리를 선택했습니다. 이제 YATA 알고리즘의 동작 방식을 자세히 살펴보겠습니다.
 
 ### YATA 알고리즘: honeyflow 예시
 
