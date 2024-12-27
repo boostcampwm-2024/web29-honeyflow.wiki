@@ -1,10 +1,10 @@
 # 동시편집
 
-저작 도구라는 주제를 고른 가장 큰 이유는 동시편집이라는 기술적 도전을 하고 싶어서였습니다.
+저희는 실시간 편집이 가능한 플랫폼 프로젝트로 동시 편집이 핵심 기능 중 하나입니다.
 
-분산 시스템에서 여러 사용자가 동시에 데이터를 수정할 때 데이터의 일관성을 어떻게 유지할 수 있을까요?
+이러한 기능을 구현하기 위해 저희는 다양한 알고리즘을 고민해보았습니다.
 
-이 흥미로운 질문에서 시작하여, 저희는 두 가지 주요 접근 방식인 OT와 CRDT에 대해 알게 되었습니다.
+동시 편집을 어떻게 하면 구현할 수 있을까요 ?
 
 ## 동시 편집을 구현할 수 있는 다양한 방법
 
@@ -110,9 +110,20 @@ OT가 인덱스로 이러한 부분을 관리하는 반면, CRDT는 각 개체�
 
 ### Delta State CRDT를 구현하는 다양한 알고리즘
 
-협업 텍스트 편집을 위한 CRDT 알고리즘은 RGA, Logoot/LSEQ, Woot, YATA 등 다양하게 존재합니다. 
+협업 텍스트 편집을 위한 Delta-State CRDT 알고리즘은 RGA, Logoot/LSEQ, Woot, YATA 등 다양하게 존재합니다.
 
-이 중에서 저희는 YATA 알고리즘을 기반으로 한 Yjs 라이브러리를 선택했습니다. 이제 YATA 알고리즘의 동작 방식을 자세히 살펴보겠습니다.
+이 중에서 저희는 YATA 알고리즘을 기반으로 한 Yjs 라이브러리를 선택했습니다.
+
+Yjs를 구성하는 YATA 알고리즘의 동작 방식을 자세히 살펴보겠습니다.
+
+ 
+
+### Indexed Sequence CRDT
+YATA는 Indexed Sequence CRDT 입니다. 
+
+- Indexed Sequence CRDT는 insert/delete 연산을 임의의 순서로 정의할 수 있는 데이터 구조를 의미합니다. 
+
+- 이러한 구조는 순서 정보를 유지하면서 여러 클라이언트의 동시 작업 처리를 위해 고안된 방식입니다. 
 
 ### YATA 알고리즘: honeyflow 예시
 
@@ -142,9 +153,31 @@ const ids = [
 ];
 ```
 
+Sequence Number
+LSeq: 두 이웃의 ID를 기준으로 새로운 ID를 생성합니다.
+RGA: 전역적으로 증가하는 카운터 사용합니다.
+YATA: 각 피어가 독립적으로 카운터를 유지하며 증감합니다. 
+Replica ID
+Sequence Number만으로는 중복을 방지할 수 없으므로, 피어의 고유 ID와 결합해 고유성을 보장합니다. 
+
 #### 2. Interleaving 문제 해결
 
-두 사용자가 동시에 "honeyflow" 끝에 "최고"와 "🍯"를 추가하는 상황을 살펴보겠습니다.
+- Interleaving은 여러 피어가 같은 인덱스에 삽입 연산을 수행할 때, 요소가 섞이는 문제입니다.
+- 예:
+원래 문서: honey !
+A: honey flow🐝 , B: honey flow🍯
+동기화 후: honey flow🐝flow🍯, honey flow🍯flow🐝f
+
+#### 문제 원인
+- 각 삽입 연산 간의 의존성을 나타낼 충분한 메타데이터가 없어서 발생합니다. 
+#### 해결책
+1. RGA:
+- 이전 요소의 ID(predecessor)를 연산에 포함해 삽입 순서를 추적합니다.
+- 그러나 시작 부분 삽입(prepends) 등에서 여전히 한계가 있습니다. 
+2. YATA:
+- 이전 요소(predecessor)와 다음 요소(successor) 정보를 함께 사용합니다.
+- 이를 left/right origins로 정의해 더 강력한 순서 추적 가능합니다.
+
 
 ```javascript
 type Block = {
@@ -212,6 +245,18 @@ const honeyflowBlocks = [
   ),
 ];
 ```
+- YATA는 delta-state CRDT로, 데이터를 배열 형태로 관리하며 각 블록(block)이 요소를 나타냅니다.
+
+#### 연산
+1. 삽입 (Insert)
+- 삽입 위치를 계산 → 좌/우 이웃의 ID 확인 → 새 블록 생성 후 삽입.
+2. 삭제 (Delete)
+- 삭제된 블록은 tombstone 처리(값을 None으로 설정).
+3. 병합 (Merge)
+- 좌/우 origins를 이용해 충돌을 해결하고, 새 블록을 적절한 위치에 삽입.
+#### 삽입 순서 결정
+- 좌/우 origins를 기준으로 삽입 가능한 경계를 설정.
+- 동시에 삽입된 요소의 순서는 피어 ID를 비교해 결정.
 
 #### 4. 병합(Merging) 프로세스
 
@@ -242,6 +287,9 @@ function merge(localBlocks, remoteBlocks) {
   }
 }
 ```
+- 병합 시 각 블록의 좌/우 origins를 기준으로 충돌 해결합니다.
+- 누락된 블록은 병합하지 않습니다.
+- 병합 순서를 정할 때, 피어 ID가 높은 블록을 뒤쪽에 배치합니다.
 
 #### 5. Delta-state 복제
 
@@ -283,6 +331,24 @@ const finalState = [
   { content: "🍯", id: { clientID: 2, clock: 0 } },
 ];
 ```
+위 예시는 honeyflow 최고 🍯 에 대한 예시입니다. 
+
+- Vector Clock:
+- 각 피어에서 가장 높은 Sequence Number를 추적.
+- Delta 생성:
+- Vector Clock 기준으로 변경된 블록과 tombstone된 블록의 ID만 포함.
+- Delta 병합
+- Delta의 새 블록과 tombstone 데이터를 기존 배열에 병합
+ 
+
+참고 
+Insertion: ID, 내용(content), 위치(position) 속성을 가지며, 편집 내용이 어떤 위치에 추가되어야 하는지 정의함.
+Deletion: 특정 Insertion의 ID를 숨김 처리하며, 편집 기록 자체는 삭제되지 않음.
+Edit은 절대 삭제되지 않음: 삭제되지 않는 기록을 통해 어떤 아이템이 어디에 있어야 하는지 항상 확신할 수 있음.
+Tombstone: 성능 최적화를 위해 Insertion이 축약(truncated)되며, 완전히 삭제된 경우 ID와 위치만 유지하는 마커로 사용됨.
+Update: 실제로는 Deletion + Insertion으로 처리되며, 기존 값을 삭제하고 새로운 값을 삽입하는 방식으로 구현됨.
+
+참고 링크: (yjs fundamental)[https://medium.com/dovetail-engineering/yjs-fundamentals-part-1-theory-232a450dad7b]
 
 이러한 YATA의 구조를 통해:
 
