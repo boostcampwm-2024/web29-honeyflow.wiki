@@ -51,9 +51,9 @@ Y-SocketIO은 동시편집에서 매번 업데이트 시점마다 이벤트를 �
 Y-WebSocket 같은 경우에는 bindState, writeState 두 가지 방식으로 데이터를 저장할 수 있는 메서드를 제공합니다. 
 
 
-writeState는 연결이 종료된 시점에서 불려져서 서버의 부하가 감소한다는 장점이 있고 결정적으로 client 끼리는 yjs 에서 구현한 CRDT 알고리즘에 의해서 알아서 업데이트가 되므로 bindState 시점에 Database에서 불러와 초기화를 하고 writeState 시점에 Database에 저장하는 방식으로 하면 CAP에서 
+writeState는 연결이 종료된 시점에서 불려져서 서버의 부하가 감소한다는 장점이 있고 결정적으로 client 끼리는 yjs 에서 구현한 CRDT 알고리즘에 의해서 알아서 업데이트가 되므로 bindState 시점에 Database에서 불러와 초기화를 하고 writeState 시점에 Database에 저장하는 방식으로 하면 CAP에서 저희는 AP를 선택하게 되었습니다. 
+
 <img width="458" alt="image" src="https://github.com/user-attachments/assets/71226d80-8a96-448e-887f-e155ca896a87">
-저희는 AP를 선택하게 되었습니다. 
 
 즉 서버는 초기 상태 로딩과 연결 종료 시점에만 데이터를 읽고 저장하므로 (`bindState`, `writeState`)하므로, **가용성을 우선**하고 **일관성은 Yjs의 CRDT를 통해 보완**합니다.
 
