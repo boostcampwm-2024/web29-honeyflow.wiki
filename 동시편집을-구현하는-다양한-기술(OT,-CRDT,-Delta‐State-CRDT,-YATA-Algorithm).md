@@ -342,19 +342,19 @@ const finalState = [
  
 
 참고 
-Insertion: ID, 내용(content), 위치(position) 속성을 가지며, 편집 내용이 어떤 위치에 추가되어야 하는지 정의함.
-Deletion: 특정 Insertion의 ID를 숨김 처리하며, 편집 기록 자체는 삭제되지 않음.
-Edit은 절대 삭제되지 않음: 삭제되지 않는 기록을 통해 어떤 아이템이 어디에 있어야 하는지 항상 확신할 수 있음.
-Tombstone: 성능 최적화를 위해 Insertion이 축약(truncated)되며, 완전히 삭제된 경우 ID와 위치만 유지하는 마커로 사용됨.
-Update: 실제로는 Deletion + Insertion으로 처리되며, 기존 값을 삭제하고 새로운 값을 삽입하는 방식으로 구현됨.
+- Insertion: ID, 내용(content), 위치(position) 속성을 가지며, 편집 내용이 어떤 위치에 추가되어야 하는지 정의함.
+- Deletion: 특정 Insertion의 ID를 숨김 처리하며, 편집 기록 자체는 삭제되지 않음.
+- Edit은 절대 삭제되지 않음: 삭제되지 않는 기록을 통해 어떤 아이템이 어디에 있어야 하는지 항상 확신할 수 있음.
+- Tombstone: 성능 최적화를 위해 Insertion이 축약(truncated)되며, 완전히 삭제된 경우 ID와 위치만 유지하는 마커로 사용됨.
+- Update: 실제로는 Deletion + Insertion으로 처리되며, 기존 값을 삭제하고 새로운 값을 삽입하는 방식으로 구현됨.
 
 참고 링크: (yjs fundamental)[https://medium.com/dovetail-engineering/yjs-fundamentals-part-1-theory-232a450dad7b]
 
 이러한 YATA의 구조를 통해:
 
-1. 문자열의 일관성 유지
-2. 삽입 시 충돌 없는 병합
-3. 네트워크 지연에도 안정적인 동작
-4. 효율적인 동기화
+1. **문자열의 일관성 유지**
+2. **삽입 시 충돌 없는 병합**
+3. **네트워크 지연에도 안정적인 동작**
+4. **효율적인 동기화**
 
 가 가능해집니다.
