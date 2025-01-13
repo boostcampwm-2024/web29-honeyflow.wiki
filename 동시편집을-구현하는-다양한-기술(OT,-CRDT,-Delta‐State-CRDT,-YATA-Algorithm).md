@@ -155,8 +155,11 @@ const ids = [
 
 Sequence Number
 LSeq: 두 이웃의 ID를 기준으로 새로운 ID를 생성합니다.
+
 RGA: 전역적으로 증가하는 카운터 사용합니다.
+
 YATA: 각 피어가 독립적으로 카운터를 유지하며 증감합니다. 
+
 Replica ID
 Sequence Number만으로는 중복을 방지할 수 없으므로, 피어의 고유 ID와 결합해 고유성을 보장합니다. 
 
