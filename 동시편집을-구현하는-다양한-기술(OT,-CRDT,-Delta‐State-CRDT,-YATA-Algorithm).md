@@ -348,7 +348,8 @@ const finalState = [
 - Tombstone: 성능 최적화를 위해 Insertion이 축약(truncated)되며, 완전히 삭제된 경우 ID와 위치만 유지하는 마커로 사용됨.
 - Update: 실제로는 Deletion + Insertion으로 처리되며, 기존 값을 삭제하고 새로운 값을 삽입하는 방식으로 구현됨.
 
-참고 링크: (yjs fundamental)[https://medium.com/dovetail-engineering/yjs-fundamentals-part-1-theory-232a450dad7b]
+참고 링크: 
+[yjs fundamental](https://medium.com/dovetail-engineering/yjs-fundamentals-part-1-theory-232a450dad7b)
 
 이러한 YATA의 구조를 통해:
 
